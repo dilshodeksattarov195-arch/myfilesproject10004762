@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "authpetch",
+        "uuid": 47424758,
+        "checksum": "u72pr"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
